@@ -8,7 +8,7 @@ Repositório com os exercícios que estou resolvendo no curso de Python do Gusta
 
 ## Sobre mim
 
-Estudante do 1° período de Engenharia de Software, em Coari-AM. Estou aprendendo Python e meu objetivo é conseguir um estágio em desenvolvimento.
+Estudante do 2° período de Engenharia de Software, em Coari-AM. Estou aprendendo Python e meu objetivo é conseguir um estágio em desenvolvimento.
 
 ## Próximos passos
 
